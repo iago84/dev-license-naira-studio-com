@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "proyecto": "license.naira-studio.com",
+  "app": "license.naira-studio.com",
+  "versionedAt": "2026-12-03T00:00:00+00:00",
+  "history": [
+    {
+      "version": "0.1.0",
+      "type": "minor",
+      "reason": "F1/F2 scaffold + licencias + API",
+      "at": "2026-12-03T00:00:00+00:00"
+    }
+  ],
+  "_base": "0.0.0",
+  "tag": "0.1.0",
+  "branch": "main"
+}
